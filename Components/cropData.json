@@ -1,0 +1,325 @@
+{
+    "date": "2025-02-14",
+    "crops": [
+      {
+        "name": "Paddy (Common)",
+        "msp_per_quintal": 2300,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 2300},
+          {"state": "Maharashtra", "msp_per_quintal": 2350},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 2300},
+          {"state": "Rajasthan", "msp_per_quintal": 2250},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 2300},
+          {"state": "Chhattisgarh", "msp_per_quintal": 2400},
+          {"state": "Jharkhand", "msp_per_quintal": 2450},
+          {"state": "Odisha", "msp_per_quintal": 2300},
+          {"state": "West Bengal", "msp_per_quintal": 2200},
+          {"state": "Bihar", "msp_per_quintal": 2300}
+        ]
+      },
+      {
+        "name": "Wheat",
+        "msp_per_quintal": 2275,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 2275},
+          {"state": "Maharashtra", "msp_per_quintal": 2250},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 2300},
+          {"state": "Rajasthan", "msp_per_quintal": 2250},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 2300},
+          {"state": "Chhattisgarh", "msp_per_quintal": 2200},
+          {"state": "Jharkhand", "msp_per_quintal": 2350},
+          {"state": "Odisha", "msp_per_quintal": 2200},
+          {"state": "West Bengal", "msp_per_quintal": 2200},
+          {"state": "Bihar", "msp_per_quintal": 2300}
+        ]
+      },
+      {
+        "name": "Barley",
+        "msp_per_quintal": 1850,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 1850},
+          {"state": "Maharashtra", "msp_per_quintal": 1800},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 1850},
+          {"state": "Rajasthan", "msp_per_quintal": 1900},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 1850},
+          {"state": "Chhattisgarh", "msp_per_quintal": 1800},
+          {"state": "Jharkhand", "msp_per_quintal": 1700},
+          {"state": "Odisha", "msp_per_quintal": 1750},
+          {"state": "West Bengal", "msp_per_quintal": 1800},
+          {"state": "Bihar", "msp_per_quintal": 1850}
+        ]
+      },
+      {
+        "name": "Gram (Chickpea)",
+        "msp_per_quintal": 5440,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 5440},
+          {"state": "Maharashtra", "msp_per_quintal": 5400},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 5500},
+          {"state": "Rajasthan", "msp_per_quintal": 5600},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 5450},
+          {"state": "Chhattisgarh", "msp_per_quintal": 5500},
+          {"state": "Jharkhand", "msp_per_quintal": 5500},
+          {"state": "Odisha", "msp_per_quintal": 5400},
+          {"state": "West Bengal", "msp_per_quintal": 5300},
+          {"state": "Bihar", "msp_per_quintal": 5450}
+        ]
+      },
+      {
+        "name": "Masur (Lentil)",
+        "msp_per_quintal": 5500,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 5500},
+          {"state": "Maharashtra", "msp_per_quintal": 5400},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 5550},
+          {"state": "Rajasthan", "msp_per_quintal": 5600},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 5500},
+          {"state": "Chhattisgarh", "msp_per_quintal": 5450},
+          {"state": "Jharkhand", "msp_per_quintal": 5500},
+          {"state": "Odisha", "msp_per_quintal": 5400},
+          {"state": "West Bengal", "msp_per_quintal": 5300},
+          {"state": "Bihar", "msp_per_quintal": 5450}
+        ]
+      },
+      {
+        "name": "Cotton",
+        "msp_per_quintal": 5750,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 5750},
+          {"state": "Maharashtra", "msp_per_quintal": 5800},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 5900},
+          {"state": "Rajasthan", "msp_per_quintal": 6000},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 5900},
+          {"state": "Chhattisgarh", "msp_per_quintal": 5800},
+          {"state": "Jharkhand", "msp_per_quintal": 5700},
+          {"state": "Odisha", "msp_per_quintal": 5500},
+          {"state": "West Bengal", "msp_per_quintal": 5400},
+          {"state": "Bihar", "msp_per_quintal": 5700}
+        ]
+      },
+      {
+        "name": "Soybean",
+        "msp_per_quintal": 4200,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 4200},
+          {"state": "Maharashtra", "msp_per_quintal": 4300},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 4400},
+          {"state": "Rajasthan", "msp_per_quintal": 4500},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 4350},
+          {"state": "Chhattisgarh", "msp_per_quintal": 4300},
+          {"state": "Jharkhand", "msp_per_quintal": 4200},
+          {"state": "Odisha", "msp_per_quintal": 4150},
+          {"state": "West Bengal", "msp_per_quintal": 4050},
+          {"state": "Bihar", "msp_per_quintal": 4250}
+        ]
+      },
+      {
+        "name": "Groundnut (Peanut)",
+        "msp_per_quintal": 4800,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 4800},
+          {"state": "Maharashtra", "msp_per_quintal": 4750},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 4900},
+          {"state": "Rajasthan", "msp_per_quintal": 5000},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 4850},
+          {"state": "Chhattisgarh", "msp_per_quintal": 4800},
+          {"state": "Jharkhand", "msp_per_quintal": 4700},
+          {"state": "Odisha", "msp_per_quintal": 4600},
+          {"state": "West Bengal", "msp_per_quintal": 4500},
+          {"state": "Bihar", "msp_per_quintal": 4750}
+        ]
+      },
+      {
+        "name": "Sugarcane",
+        "msp_per_quintal": 355,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 355},
+          {"state": "Maharashtra", "msp_per_quintal": 360},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 350},
+          {"state": "Rajasthan", "msp_per_quintal": 340},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 375},
+          {"state": "Chhattisgarh", "msp_per_quintal": 360},
+          {"state": "Jharkhand", "msp_per_quintal": 350},
+          {"state": "Odisha", "msp_per_quintal": 345},
+          {"state": "West Bengal", "msp_per_quintal": 330},
+          {"state": "Bihar", "msp_per_quintal": 350}
+        ]
+      },
+      {
+        "name": "Sunflower",
+        "msp_per_quintal": 6000,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 6000},
+          {"state": "Maharashtra", "msp_per_quintal": 6100},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 6200},
+          {"state": "Rajasthan", "msp_per_quintal": 6300},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 6150},
+          {"state": "Chhattisgarh", "msp_per_quintal": 6000},
+          {"state": "Jharkhand", "msp_per_quintal": 5900},
+          {"state": "Odisha", "msp_per_quintal": 5800},
+          {"state": "West Bengal", "msp_per_quintal": 5700},
+          {"state": "Bihar", "msp_per_quintal": 6000}
+        ]
+      },
+      {
+        "name": "Maize (Corn)",
+        "msp_per_quintal": 1850,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 1850},
+          {"state": "Maharashtra", "msp_per_quintal": 1900},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 1950},
+          {"state": "Rajasthan", "msp_per_quintal": 2000},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 1900},
+          {"state": "Chhattisgarh", "msp_per_quintal": 1850},
+          {"state": "Jharkhand", "msp_per_quintal": 1800},
+          {"state": "Odisha", "msp_per_quintal": 1750},
+          {"state": "West Bengal", "msp_per_quintal": 1700},
+          {"state": "Bihar", "msp_per_quintal": 1850}
+        ]
+      },
+      {
+        "name": "Jowar",
+        "msp_per_quintal": 2600,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 2600},
+          {"state": "Maharashtra", "msp_per_quintal": 2650},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 2700},
+          {"state": "Rajasthan", "msp_per_quintal": 2750},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 2600},
+          {"state": "Chhattisgarh", "msp_per_quintal": 2550},
+          {"state": "Jharkhand", "msp_per_quintal": 2500},
+          {"state": "Odisha", "msp_per_quintal": 2450},
+          {"state": "West Bengal", "msp_per_quintal": 2400},
+          {"state": "Bihar", "msp_per_quintal": 2550}
+        ]
+      },
+      {
+        "name": "Bajra (Pearl Millet)",
+        "msp_per_quintal": 1950,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 1950},
+          {"state": "Maharashtra", "msp_per_quintal": 2000},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 2050},
+          {"state": "Rajasthan", "msp_per_quintal": 2100},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 2000},
+          {"state": "Chhattisgarh", "msp_per_quintal": 1950},
+          {"state": "Jharkhand", "msp_per_quintal": 1900},
+          {"state": "Odisha", "msp_per_quintal": 1850},
+          {"state": "West Bengal", "msp_per_quintal": 1800},
+          {"state": "Bihar", "msp_per_quintal": 1950}
+        ]
+      },
+      {
+        "name": "Sorghum",
+        "msp_per_quintal": 2500,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 2500},
+          {"state": "Maharashtra", "msp_per_quintal": 2550},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 2600},
+          {"state": "Rajasthan", "msp_per_quintal": 2650},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 2550},
+          {"state": "Chhattisgarh", "msp_per_quintal": 2500},
+          {"state": "Jharkhand", "msp_per_quintal": 2450},
+          {"state": "Odisha", "msp_per_quintal": 2400},
+          {"state": "West Bengal", "msp_per_quintal": 2350},
+          {"state": "Bihar", "msp_per_quintal": 2500}
+        ]
+      },
+      {
+        "name": "Rice (Fine)",
+        "msp_per_quintal": 2720,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 2720},
+          {"state": "Maharashtra", "msp_per_quintal": 2750},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 2800},
+          {"state": "Rajasthan", "msp_per_quintal": 2850},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 2750},
+          {"state": "Chhattisgarh", "msp_per_quintal": 2700},
+          {"state": "Jharkhand", "msp_per_quintal": 2650},
+          {"state": "Odisha", "msp_per_quintal": 2600},
+          {"state": "West Bengal", "msp_per_quintal": 2550},
+          {"state": "Bihar", "msp_per_quintal": 2700}
+        ]
+      },
+      {
+        "name": "Tobacco",
+        "msp_per_quintal": 1500,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 1500},
+          {"state": "Maharashtra", "msp_per_quintal": 1550},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 1600},
+          {"state": "Rajasthan", "msp_per_quintal": 1650},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 1550},
+          {"state": "Chhattisgarh", "msp_per_quintal": 1500},
+          {"state": "Jharkhand", "msp_per_quintal": 1450},
+          {"state": "Odisha", "msp_per_quintal": 1400},
+          {"state": "West Bengal", "msp_per_quintal": 1350},
+          {"state": "Bihar", "msp_per_quintal": 1500}
+        ]
+      },
+      {
+        "name": "Potato",
+        "msp_per_quintal": 950,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 950},
+          {"state": "Maharashtra", "msp_per_quintal": 1000},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 1050},
+          {"state": "Rajasthan", "msp_per_quintal": 1100},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 1000},
+          {"state": "Chhattisgarh", "msp_per_quintal": 950},
+          {"state": "Jharkhand", "msp_per_quintal": 900},
+          {"state": "Odisha", "msp_per_quintal": 850},
+          {"state": "West Bengal", "msp_per_quintal": 800},
+          {"state": "Bihar", "msp_per_quintal": 950}
+        ]
+      },
+      {
+        "name": "Tomato",
+        "msp_per_quintal": 1200,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 1200},
+          {"state": "Maharashtra", "msp_per_quintal": 1250},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 1300},
+          {"state": "Rajasthan", "msp_per_quintal": 1350},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 1250},
+          {"state": "Chhattisgarh", "msp_per_quintal": 1200},
+          {"state": "Jharkhand", "msp_per_quintal": 1150},
+          {"state": "Odisha", "msp_per_quintal": 1100},
+          {"state": "West Bengal", "msp_per_quintal": 1050},
+          {"state": "Bihar", "msp_per_quintal": 1200}
+        ]
+      },
+      {
+        "name": "Onion",
+        "msp_per_quintal": 2500,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 2500},
+          {"state": "Maharashtra", "msp_per_quintal": 2550},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 2600},
+          {"state": "Rajasthan", "msp_per_quintal": 2650},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 2550},
+          {"state": "Chhattisgarh", "msp_per_quintal": 2500},
+          {"state": "Jharkhand", "msp_per_quintal": 2450},
+          {"state": "Odisha", "msp_per_quintal": 2400},
+          {"state": "West Bengal", "msp_per_quintal": 2350},
+          {"state": "Bihar", "msp_per_quintal": 2500}
+        ]
+      },
+      {
+        "name": "Cabbage",
+        "msp_per_quintal": 500,
+        "states": [
+          {"state": "Gujarat", "msp_per_quintal": 500},
+          {"state": "Maharashtra", "msp_per_quintal": 550},
+          {"state": "Madhya Pradesh", "msp_per_quintal": 600},
+          {"state": "Rajasthan", "msp_per_quintal": 650},
+          {"state": "Uttar Pradesh", "msp_per_quintal": 550},
+          {"state": "Chhattisgarh", "msp_per_quintal": 500},
+          {"state": "Jharkhand", "msp_per_quintal": 450},
+          {"state": "Odisha", "msp_per_quintal": 400},
+          {"state": "West Bengal", "msp_per_quintal": 350},
+          {"state": "Bihar", "msp_per_quintal": 500}
+        ]
+      }
+    ]
+  }

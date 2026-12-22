@@ -1,0 +1,70 @@
+
+
+.market-tracker-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: #f8fdf8;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.loader, .error-message, .no-results {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #d9534f;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.crop-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #008000; 
+    text-align: center;
+}
+
+
+.price-details {
+    margin-top: 12px;
+    padding: 12px;
+    border-top: 1px solid #ccc;
+    background: #f9f9f9;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.price-item {
+    font-size: 16px;
+    padding: 8px;
+    background: #f2f2f2;
+    border-radius: 5px;
+    color: #333; 
+    font-weight: 500;
+}
+
+.date {
+    font-size: 14px;
+    color: #666; 
+    font-weight: 500;
+    text-align: right;
+    margin-top: 5px;
+}
